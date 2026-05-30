@@ -1,0 +1,25 @@
+DISCHARGE SUMMARY
+
+Patient: Tyler Brooks | DOB: 1998-05-11 | MRN: 100455
+Admission Date: 2024-11-20 | Discharge Date: 2024-11-22
+Attending Physician: Dr. Anita Reddy, MD (General Surgery)
+
+PRINCIPAL DIAGNOSIS:
+Acute appendicitis, uncomplicated
+
+SECONDARY DIAGNOSES:
+- None
+
+HOSPITAL COURSE:
+Mr. Brooks is a 26-year-old male who presented to the ED with a 12-hour history of periumbilical pain migrating to the right lower quadrant, nausea, and low-grade fever (38.1°C). CT abdomen and pelvis confirmed acute appendicitis without perforation or abscess. He was taken to the OR for laparoscopic appendectomy, which was performed without complication. He tolerated a regular diet on POD1 and was discharged on POD2 in excellent condition.
+
+MEDICATIONS AT DISCHARGE:
+- Ibuprofen 600 mg every 6 hours as needed for pain x 5 days
+- Acetaminophen 500 mg every 6 hours as needed
+
+FOLLOW-UP PLAN:
+- Surgery clinic in 2 weeks for wound check
+- Return to full activity in 2-3 weeks
+- Return to ED for fever >38.5°C, worsening abdominal pain, or wound drainage
+
+CONDITION AT DISCHARGE: Good

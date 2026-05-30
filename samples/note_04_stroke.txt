@@ -1,0 +1,33 @@
+DISCHARGE SUMMARY
+
+Patient: Eleanor Voss | DOB: 1945-01-30 | MRN: 100672
+Admission Date: 2024-11-12 | Discharge Date: 2024-11-19
+Attending Physician: Dr. Samuel Park, MD (Neurology)
+
+PRINCIPAL DIAGNOSIS:
+Acute ischemic stroke — left middle cerebral artery territory
+
+SECONDARY DIAGNOSES:
+- Hypertension
+- Paroxysmal atrial fibrillation (known)
+- Dysphagia (post-stroke, moderate)
+- Depression (pre-existing)
+
+HOSPITAL COURSE:
+Mrs. Voss is a 79-year-old female with known hypertension and paroxysmal AF (on rivaroxaban, held for dental procedure 3 days prior) who presented with sudden-onset right-sided weakness and aphasia. NIHSS was 14 on arrival. CT head showed no hemorrhage; MRI confirmed acute left MCA infarct. IV tPA was administered within 3 hours of symptom onset. She did not undergo mechanical thrombectomy due to ASPECTS score. Post-tPA course was complicated by mild hemorrhagic transformation (HI-1), managed conservatively. Rivaroxaban was restarted on day 5. Speech therapy and PT/OT initiated. Patient requires modified texture diet at discharge.
+
+MEDICATIONS AT DISCHARGE:
+- Rivaroxaban 20 mg with evening meal
+- Amlodipine 10 mg daily
+- Lisinopril 5 mg daily
+- Sertraline 50 mg daily
+- Aspirin 81 mg daily (to be discontinued after 1 month per neurology guidance)
+
+FOLLOW-UP PLAN:
+- Neurology stroke clinic in 2 weeks
+- Cardiac monitoring (30-day Holter) to assess AF burden
+- Speech therapy outpatient 3x/week
+- PT/OT outpatient 3x/week
+- Caregiver training completed prior to discharge
+
+CONDITION AT DISCHARGE: Improving, moderate disability

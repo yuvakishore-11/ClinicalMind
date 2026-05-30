@@ -1,0 +1,28 @@
+DISCHARGE SUMMARY
+
+Patient: Maria Santos | DOB: 1968-07-22 | MRN: 100891
+Admission Date: 2024-11-18 | Discharge Date: 2024-11-26
+Attending Physician: Dr. Kevin Oluwole, MD (Internal Medicine / ICU)
+
+PRINCIPAL DIAGNOSIS:
+Sepsis secondary to community-acquired pneumonia (CAP)
+
+SECONDARY DIAGNOSES:
+- Acute kidney injury, stage 2 (resolved)
+- Atrial fibrillation with rapid ventricular response (new)
+
+HOSPITAL COURSE:
+Ms. Santos is a 56-year-old female with no significant past medical history who presented with 3-day history of fever (39.8°C), productive cough, and confusion. Initial lactate 3.2 mmol/L, WBC 19,000. Blood cultures grew Streptococcus pneumoniae. She was admitted to the ICU, started on broad-spectrum antibiotics (piperacillin-tazobactam, vancomycin), and required vasopressor support for 48 hours. She was de-escalated to ceftriaxone after sensitivities returned. Renal function normalized by day 5. New-onset atrial fibrillation was rate-controlled with metoprolol; anticoagulation deferred pending outpatient evaluation.
+
+MEDICATIONS AT DISCHARGE:
+- Amoxicillin-clavulanate 875/125 mg twice daily x 5 days (to complete antibiotic course)
+- Metoprolol tartrate 25 mg twice daily
+- Pantoprazole 40 mg daily
+
+FOLLOW-UP PLAN:
+- Infectious Disease clinic in 1 week for antibiotic completion review
+- Cardiology referral for atrial fibrillation workup and anticoagulation decision within 2 weeks
+- Repeat BMP in 1 week to confirm renal recovery
+- Patient educated on signs of infection recurrence
+
+CONDITION AT DISCHARGE: Guarded but stable

@@ -1,0 +1,34 @@
+DISCHARGE SUMMARY
+
+Patient: Robert Kimani | DOB: 1955-09-03 | MRN: 100788
+Admission Date: 2024-11-21 | Discharge Date: 2024-11-24
+Attending Physician: Dr. Lena Schwartz, MD (Pulmonology)
+
+PRINCIPAL DIAGNOSIS:
+Acute exacerbation of COPD (AECOPD)
+
+SECONDARY DIAGNOSES:
+- COPD, GOLD Stage III
+- Chronic hypoxemic respiratory failure
+- Tobacco use disorder (40 pack-year history, currently smoking)
+- Osteoporosis
+
+HOSPITAL COURSE:
+Mr. Kimani is a 69-year-old male with severe COPD who presented with 3-day history of worsening dyspnea, increased sputum production (purulent), and reduced exercise tolerance. SpO2 on arrival was 84% on room air. He was started on supplemental oxygen, nebulized bronchodilators (albuterol and ipratropium), IV methylprednisolone, and azithromycin. Sputum culture grew Haemophilus influenzae. He responded well, was transitioned to oral prednisone, and SpO2 stabilized above 92% on 2L NC. Home oxygen therapy initiated at discharge.
+
+MEDICATIONS AT DISCHARGE:
+- Prednisone 40 mg daily x 5 days (taper)
+- Azithromycin 250 mg daily x 3 days (to complete 5-day course)
+- Tiotropium 18 mcg inhaled once daily
+- Fluticasone/salmeterol 250/50 mcg inhaled twice daily
+- Albuterol 90 mcg MDI every 4-6 hours as needed
+- Calcium 600 mg + Vitamin D 400 IU twice daily
+
+FOLLOW-UP PLAN:
+- Pulmonology clinic in 1 week
+- Home oxygen: 2L NC at rest, 4L NC with exertion
+- Smoking cessation counseling; refer to quit-line
+- Repeat PFTs in 6 weeks
+- Patient educated on COPD action plan
+
+CONDITION AT DISCHARGE: Stable, on supplemental oxygen

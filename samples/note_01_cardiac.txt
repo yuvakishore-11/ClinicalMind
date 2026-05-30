@@ -1,0 +1,33 @@
+DISCHARGE SUMMARY
+
+Patient: John Hargrove | DOB: 1952-03-14 | MRN: 100234
+Admission Date: 2024-11-10 | Discharge Date: 2024-11-15
+Attending Physician: Dr. Priya Mehta, MD (Cardiology)
+
+PRINCIPAL DIAGNOSIS:
+Acute ST-elevation myocardial infarction (STEMI), anterior wall
+
+SECONDARY DIAGNOSES:
+- Hypertension, poorly controlled
+- Type 2 diabetes mellitus
+- Hyperlipidemia
+
+HOSPITAL COURSE:
+Mr. Hargrove is a 72-year-old male who presented to the ED with acute onset chest pain radiating to the left arm, diaphoresis, and dyspnea. EKG demonstrated ST elevations in leads V1-V4. He was taken emergently to the cardiac catheterization laboratory where a 95% occlusion of the LAD was identified and treated with PCI and drug-eluting stent placement. Post-procedure course was uncomplicated. Troponin peaked at 18.4 ng/mL. Echocardiogram showed EF of 40%, reduced from baseline.
+
+MEDICATIONS AT DISCHARGE:
+- Aspirin 81 mg daily
+- Clopidogrel 75 mg daily
+- Metoprolol succinate 50 mg daily
+- Lisinopril 10 mg daily
+- Atorvastatin 80 mg nightly
+- Metformin 500 mg twice daily
+
+FOLLOW-UP PLAN:
+- Cardiology clinic in 1 week (Dr. Mehta)
+- Repeat echocardiogram in 6 weeks
+- Cardiac rehabilitation enrollment
+- Primary care in 2 weeks for diabetes management
+- Patient instructed to call 911 for any recurrent chest pain
+
+CONDITION AT DISCHARGE: Stable
